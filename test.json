@@ -1,0 +1,7 @@
+{
+  "versionCode": 58,
+  "versionName": "0.58-home-test",
+  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-58-HOME-TEST.apk",
+  "sha256": "ae6487331cac6dd2aaf9df3da99819fbb3585d3b2bd3714aa7464c7615612c22",
+  "notes": "Тест: компактный док, часы, плавность навигации и системные действия."
+}
