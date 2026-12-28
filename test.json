@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "0.61-home-test",
-  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-61-HOME-TEST.apk",
-  "sha256": "04c84aa728f04bc348c034b11d4eaf78748524fe950646847cc24ee202a24e58",
-  "notes": "Выбор установленного VPN в виджете, управление WireGuard после настройки, сохранение выбора."
+  "versionCode": 63,
+  "versionName": "0.63-home-test",
+  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-63-HOME-TEST.apk",
+  "sha256": "97b2fd188a3b112c72afb24e4d48c84a1feb172c076a6fd7613b56d70ba85230",
+  "notes": "Связь с телефоном и ПК, настоящий QR, живая погода, настройки звука и пульта, чистый VPN-виджет и связь с существующими туннелями WireGuard."
 }
