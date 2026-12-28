@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "0.59-home-test",
-  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-59-HOME-TEST.apk",
-  "sha256": "a466f8e6d88b43e5994f1e3e6cd7fbb5582e66c83b11955f1ad19e74d17b22a1",
-  "notes": "Тест: компактный док, часы, плавность навигации и системные действия; правая шестерёнка вращается по часовой при открытии и против часовой при закрытии."
+  "versionCode": 61,
+  "versionName": "0.61-home-test",
+  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-61-HOME-TEST.apk",
+  "sha256": "04c84aa728f04bc348c034b11d4eaf78748524fe950646847cc24ee202a24e58",
+  "notes": "Выбор установленного VPN в виджете, управление WireGuard после настройки, сохранение выбора."
 }
