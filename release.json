@@ -1,0 +1,7 @@
+{
+  "versionCode": 65,
+  "versionName": "0.65",
+  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-65.apk",
+  "sha256": "493af3c0958fa28754a3378578fe88e48f44c2aa01829268440bb088165ba6d0",
+  "notes": "Полный переход к рабочей сборке LumenTV: удалены все демонстрационные действия, медиа-заглушки, виртуальный пульт и тестовый баннер. Совместимость с обновлением предыдущих установок сохранена."
+}

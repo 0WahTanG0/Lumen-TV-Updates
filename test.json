@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "0.64",
-  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-64-HOME-TEST.apk",
-  "sha256": "5ce28d42726e8456c6c3c87d268ccbad90a77272033ca06aafa9a2b041fbbeff",
-  "notes": "Реальные приложения и удаление через Android, автоматическое обновление списка, действительные HDMI-входы, очищенные надписи и защита от демонстрационного режима."
+  "versionCode": 65,
+  "versionName": "0.65",
+  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-65.apk",
+  "sha256": "493af3c0958fa28754a3378578fe88e48f44c2aa01829268440bb088165ba6d0",
+  "notes": "Полный переход к рабочей сборке LumenTV: удалены все демонстрационные действия, медиа-заглушки, виртуальный пульт и тестовый баннер. Совместимость с обновлением предыдущих установок сохранена."
 }
