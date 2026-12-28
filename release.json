@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "0.66",
-  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-66.apk",
-  "sha256": "bcea48a8479e243941cb7b66cc5f62ef6fc12932353003d02efb957be4c90041",
-  "notes": "Погода: точные иконки для всех состояний, день/ночь, дата и время наблюдения, завтрашний максимум и отметка устаревших данных."
+  "versionCode": 68,
+  "versionName": "0.68",
+  "apkUrl": "https://raw.githubusercontent.com/0WahTanG0/Lumen-TV-Updates/main/apks/LumenTV-68.apk",
+  "sha256": "224be18a2679abaf01d4dadb75abbb8dcecbeb9dfba14240c0ad69c9e7f33d94",
+  "notes": "VPN: убрана лишняя строка, тумблер в компактном виджете, устранена блокировка переключения Lumen VPN при отсутствии подтверждения статуса."
 }
